@@ -1,0 +1,26 @@
+const { Telegraf, Markup } = require('telegraf')
+
+const bot = new Telegraf('8643902418:AAGAYiSl8NykxSHMR26yolt7h0qQoUA2dxg')
+
+bot.start((ctx) => {
+    ctx.reply(
+        'Assalomu alaykum 👋\nUstaBor botiga xush kelibsiz!',
+        Markup.keyboard([
+            ['🔍 Usta topish'],
+            ['🛠 Usta qo‘shish']
+        ]).resize()
+    )
+})
+
+bot.hears('🔍 Usta topish', (ctx) => {
+    ctx.reply('Viloyatni tanlang 👇')
+})
+
+bot.hears('🛠 Usta qo‘shish', (ctx) => {
+    ctx.reply('Usta qo‘shish bo‘limi')
+})
+
+bot.launch()
+
+console.log('Bot ishlayapti 🚀')
+const bot = new Telegraf('8643902418:AAGAYiSl8NykxSHMR26yolt7h0qQoUA2dxg')
